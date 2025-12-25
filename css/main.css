@@ -1,0 +1,293 @@
+@media screen and (max-width: 500px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: rgba(34, 39, 43, 1);
+    }
+
+
+
+    .container {
+        max-width: 380px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 0 20px auto;
+    }
+
+    .ridezilla {
+        position: relative;
+        background-repeat: no-repeat;
+        background-position: calc(50% + 140px) calc(50% - 40px);
+        background-image: url("../images/ridezilla-back.svg");
+    }
+
+    .ridezilla_inner {
+        padding: 426px 91px;
+    }
+
+    .Multiplied {
+        position: relative;
+        background-repeat: no-repeat;
+        background-position: calc(50% - 1px) calc(50% + 333px);
+        background-image: url("../images/multipliedlogo.svg");
+    }
+
+    .Multiplied_inner_top {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        padding: 80px 63px 0 75px;
+    }
+
+    .Multiplied_inner_top_link img {
+        margin-bottom: 87px;
+    }
+
+    .Multiplied_inner_top_img {
+        margin-bottom: 50px;
+    }
+
+    .Multiplied_inner_bottom {
+        /* align-items: center;
+        display: flex;
+        flex-direction: column; */
+    }
+
+    .informations {
+        max-width: 275px;
+        width: 100%;
+    }
+
+    .informations_title {
+        font-weight: 600;
+        font-size: 40px;
+        line-height: 30px;
+        color: rgba(217, 217, 217, 1);
+        margin: 0;
+        margin-bottom: 12px;
+    }
+
+    .informations_title span {
+        color: rgba(255, 188, 7, 1);
+        font-weight: 900;
+        font-size: 40px;
+        line-height: 100%;
+        margin: 0;
+    }
+
+    .informations_text {
+        font-weight: 600;
+        font-size: 15px;
+        line-height: 100%;
+        color: rgba(255, 255, 255, 1);
+        margin: 0;
+    }
+
+    .reception_inner {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .taxi {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .reception_inner_links {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .reception_inner_form {
+        margin-bottom: 20px;
+    }
+
+    .reception_inner_form label {
+        display: block;
+        font-size: 20px;
+        font-weight: 700;
+        color: #ffffff;
+        margin: 0 0 25px 0;
+        padding-left: 5px
+    }
+
+    .reception_inner_form_input {
+        display: flex;
+        align-items: center;
+        background: #2d3342;
+        border-radius: 15px;
+        padding: 18px 100px 19px 17px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .reception_inner_form_input span {
+        font-size: 17px;
+        font-weight: 700;
+        color: #ffffff;
+        margin: 0 16px 0 0;
+    }
+
+    .reception_inner_form_input input {
+        flex: 1;
+        background: transparent;
+        border: none;
+        outline: none;
+        font-size: 15px;
+        color: #ffffff;
+        font-weight: 500;
+    }
+
+    .reception_inner_text {
+        font-size: 13px;
+        font-weight: 300;
+        color: #FFFFFF99;
+        margin: 0 0 30px 0;
+        text-align: center;
+    }
+
+    .reception_inner_list {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        gap: 10px;
+        list-style: none;
+        margin-bottom: 32px;
+    }
+
+    .reception_inner_list_item {
+        max-width: 50px;
+        width: 100%;
+        border-radius: 15px;
+        background-color: rgba(34, 39, 43, 1);
+        box-shadow: 0 18px 5px rgba(0, 0, 0, 0.25);
+    }
+
+    .reception_inner_list_item_link {
+        display: block;
+        width: 40px;
+        height: 40px;
+        text-decoration: none;
+    }
+
+    .reception_inner_list_item_link img {
+        display: block;
+    }
+
+
+    .reception_inner_link {
+        display: block;
+        padding: 8px 130px;
+        background: #FFBC07;
+        border: none;
+        border-radius: 13px;
+        font-size: 20px;
+        font-weight: 600;
+        color: #FFFFFF;
+        cursor: pointer;
+        text-transform: uppercase;
+        text-align: center;
+        text-decoration: none;
+        box-shadow: 0 8px 24px rgba(253, 185, 44, 0.3);
+    }
+
+    .maps_inner img {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .maps_inner_top {
+        display: flex;
+        background-color: rgba(45, 52, 60, 1);
+        border-radius: 25px;
+        max-width: 430px;
+        width: 100%;
+        gap: 17px;
+        /* align-items: flex-start; */
+    }
+
+    .maps_inner_top img {
+        margin-top: 5px;
+    }
+
+    .news {
+        flex: 1;
+    }
+
+    .news_text {
+        font-size: 15px;
+        font-weight: 400;
+        color: #ffffff;
+        line-height: 1.6;
+        margin-bottom: 8px;
+    }
+
+    .maps_inner_bottom {
+        background-color: rgba(34, 39, 43, 1);
+        border-radius: 40px;
+        max-width: 430px;
+        width: 100%;
+    }
+
+    .maps_inner_bottom_list {
+        padding: 0;
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        list-style: none;
+        margin-bottom: 23px;
+    }
+
+    .maps_inner_bottom_list_item {
+        background: #1e2230;
+        border-radius: 14px;
+        padding: 11px 11px 11px 7px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        max-width: 90px;
+        width: 100%;
+        flex: 1;
+    }
+
+    .maps_inner_bottom_list_item_text {
+        font-size: 12px;
+        color: #ffffff;
+        font-weight: 500;
+        text-align: center;
+        margin: 0;
+    }
+
+    .maps_inner_bottom_list_item span {
+        background: #1e2230;
+        border-radius: 14px;
+        padding: 11px 11px 11px 7px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+
+    }
+
+
+    .maps_inner_bottom_link {
+        display: block;
+        padding: 11px 74px;
+        background: #FFBC07;
+        border: none;
+        border-radius: 13px;
+        font-size: 20px;
+        font-weight: 600;
+        color: #FFFFFF;
+        cursor: pointer;
+        text-transform: uppercase;
+        text-align: center;
+        text-decoration: none;
+        box-shadow: 0 8px 24px rgba(253, 185, 44, 0.3);
+    }
+}
